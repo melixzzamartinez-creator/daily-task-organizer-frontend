@@ -14,15 +14,14 @@
 
 ## Navigation Links
 
-- Home (`/`) → Redirects to `/tasks` if signed in, otherwise `/login`.
-- Login (`/login`) → Goes to `/tasks` after successful login.
-- Register (`/register`) → Goes to `/tasks` after successful registration.
-- Task List (`/tasks`) → Can open a task, create a new task, or open the profile.
-- New Task (`/tasks/new`) → Returns to `/tasks` after saving or canceling.
-- Task Detail (`/tasks/:id`) → Can edit, delete, or return to `/tasks`.
-- Edit Task (`/tasks/:id/edit`) → Returns to task details after saving or canceling.
-- Profile (`/profile`) → Can return to `/tasks` or log out.
-- Not Found (`*`) → Shows a not-found message and a link back to `/tasks`.
+| Screen | Action / Link Text | Destination Path | After-Action Note |
+|---|---|---|---|
+| Task List | Click task row | `/tasks/:id` | Opens selected task |
+| Task List | Click "New Task" | `/tasks/new` | Opens new task form |
+| Task List | Click "Profile" | `/profile` | Opens profile |
+| Task Detail | Click "Edit" | `/tasks/:id/edit` | Opens edit form |
+| Task Detail | Click "Delete" | `/tasks` | Deletes task and returns to task list |
+| Task Detail | Click "Back / Close" | `/tasks` | Returns to task list |
 
 ## Sign-in Requirements
 
@@ -37,3 +36,10 @@
 | Edit Task | Yes |
 | Profile | Yes |
 | Not Found | No |
+
+## Protected Route Behavior
+
+- If a signed-out user tries to access `/tasks`, redirect them to `/login`.
+- If a signed-out user tries to access `/tasks/123`, redirect them to `/login`.
+- After successfully logging in, redirect the user to `/tasks`.
+- Signed-in users can access all protected screens.
