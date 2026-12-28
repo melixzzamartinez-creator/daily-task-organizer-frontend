@@ -1,16 +1,47 @@
-# React + Vite
+# Daily Task Organizer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Description
 
-Currently, two official plugins are available:
+Daily Task Organizer is a React application that helps users create, view, edit, delete, and complete daily tasks so they can stay organized and keep track of their responsibilities.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Backend API
 
-## React Compiler
+This frontend will connect to the FE103 reference task API to manage tasks.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Local API URL: `http://localhost:8000`
 
-## Expanding the ESLint configuration
+## Technologies
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- JavaScript
+- CSS
+- ESLint
+
+## How to Run Locally
+
+1. Clone the repository.
+2. Open the project folder in your terminal.
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL shown in your terminal.
+
+## Project Structure
+
+- src/ — React components and application styles.
+- public/ — Static assets.
+- docs/ — Project planning documents, user stories, and acceptance criteria.
+
+## Planning Documents
+
+Planning documents will be stored in the docs/ folder.
